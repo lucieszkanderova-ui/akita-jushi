@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akita Inu Jushiro Petaki Kenscha</title>
+  <meta name="description" content="Oficiální stránka psa Akita Inu Jushiro Petaki Kenscha." />
+  <style>
+    :root {
+      --bg: #f6f2eb;
+      --card: #ffffff;
+      --text: #2b2b2b;
+      --accent: #9b5d2e;
+      --accent-dark: #6f3f1c;
+      --muted: #6b6b6b;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: linear-gradient(180deg, #fff 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 4rem 1.25rem 3rem;
+      text-align: center;
+      background: radial-gradient(circle at top, #ffe9d5 0%, #f9f3ec 55%, transparent 100%);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      color: var(--accent-dark);
+    }
+
+    .subtitle {
+      margin-top: 0.75rem;
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+
+    main {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 1.25rem 3rem;
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 1.2rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      border: 1px solid #f0e3d8;
+    }
+
+    .hero-card {
+      grid-column: 1 / -1;
+      display: grid;
+      gap: 1rem;
+      align-items: center;
+      grid-template-columns: minmax(220px, 300px) 1fr;
+    }
+
+    .dog-photo {
+      width: 100%;
+      border-radius: 14px;
+      object-fit: cover;
+      aspect-ratio: 4 / 5;
+      border: 4px solid #f7e3d1;
+    }
+
+    h2 { margin-top: 0; color: var(--accent); }
+
+    ul { padding-left: 1.15rem; margin: 0; }
+
+    .badge {
+      display: inline-block;
+      margin-top: 0.8rem;
+      background: #fcead9;
+      color: var(--accent-dark);
+      border-radius: 999px;
+      padding: 0.35rem 0.85rem;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      padding: 1.5rem 1rem 2rem;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 700px) {
+      .hero-card { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Akita Inu Jushiro Petaki Kenscha</h1>
+    <p class="subtitle">Věrný parťák, hrdý hlídač a milovaný člen rodiny.</p>
+  </header>
+
+  <main>
+    <section class="card hero-card">
+      <img class="dog-photo" src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=700&q=80" alt="Akita Inu Jushiro Petaki Kenscha" />
+      <div>
+        <h2>Představujeme Jushira</h2>
+        <p>
+          Jushiro Petaki Kenscha je nádherný pes plemene Akita Inu s klidnou povahou,
+          velkým srdcem a přirozenou elegancí. Miluje dlouhé procházky, čerstvý vzduch
+          a čas strávený se svou rodinou.
+        </p>
+        <span class="badge">#AkitaInu #Jushiro</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Jushiro v kostce</h2>
+      <ul>
+        <li><strong>Plemeno:</strong> Akita Inu</li>
+        <li><strong>Jméno:</strong> Jushiro Petaki Kenscha</li>
+        <li><strong>Povaha:</strong> oddaný, klidný, sebevědomý</li>
+        <li><strong>Oblíbená aktivita:</strong> dlouhé procházky a hlídání domu</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Co má rád</h2>
+      <ul>
+        <li>Ranní procházky v přírodě</li>
+        <li>Hry s rodinou a dětmi</li>
+        <li>Pamlsky po tréninku</li>
+        <li>Odpočinek na svém oblíbeném místě</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Zajímavosti o Akita Inu</h2>
+      <p>
+        Akita Inu je japonské plemeno známé svou věrností, důstojností a silným ochranným instinktem.
+        Správná socializace a laskavé, důsledné vedení z něj dělají skvělého rodinného psa.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Web věnovaný Jushirovi Petaki Kenscha.
+  </footer>
+</body>
+</html>
